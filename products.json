@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 79.99,
+        "description": "High-quality wireless headphones with noise cancellation"
+    },
+    {
+        "id": 2,
+        "name": "USB-C Cable",
+        "price": 12.99,
+        "description": "Durable USB-C charging and data cable"
+    },
+    {
+        "id": 3,
+        "name": "Laptop Stand",
+        "price": 49.99,
+        "description": "Adjustable aluminum laptop stand"
+    },
+    {
+        "id": 4,
+        "name": "Mechanical Keyboard",
+        "price": 129.99,
+        "description": "RGB mechanical keyboard with Cherry MX switches"
+    },
+    {
+        "id": 5,
+        "name": "Webcam HD",
+        "price": 89.99,
+        "description": "1080p HD webcam with auto-focus"
+    },
+    {
+        "id": 6,
+        "name": "Phone Charger",
+        "price": 39.99,
+        "description": "Fast charging phone charger with dual ports"
+    }
+]
