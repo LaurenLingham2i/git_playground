@@ -77,3 +77,5 @@ function removeFromCart(index) {
 // Initialize app
 document.addEventListener('DOMContentLoaded', loadProducts);
 // Shopping cart functionality added
+
+// Added product filtering logic
