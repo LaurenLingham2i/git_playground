@@ -24,3 +24,7 @@ A basic ecommerce website built with HTML, CSS, and JavaScript.
 - Implement user authentication
 - Add product filters and search
 - Integrate payment gateway
+
+
+## Deployment Information
+Project ready for initial deployment.
