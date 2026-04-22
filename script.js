@@ -76,8 +76,7 @@ function removeFromCart(index) {
 
 // Initialize app
 document.addEventListener('DOMContentLoaded', loadProducts);
-// Shopping cart functionality added
-
+// TEST BRANCH: Enhanced shopping cart with save feature
 // Added product filtering logic
-
 // Added search functionality
+// Merged features: shopping cart, search, and filtering all integrated
